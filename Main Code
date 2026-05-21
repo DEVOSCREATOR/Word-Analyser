@@ -1,0 +1,256 @@
+print("Welcome To Word Definer!")
+word = input("Type in a word: ").lower().strip()
+
+if any(v in word for v in "aeiou"):
+    print("This word contains a vowel!")
+else:
+    print("This word does not contain a vowel!")
+
+if "'s" in word:
+    print("This word is possessive!")
+
+pronouns = {
+    "i": "personal pronoun (subject)",
+    "me": "personal pronoun (object)",
+    "my": "possessive pronoun",
+    "mine": "possessive pronoun",
+    "myself": "reflexive pronoun",
+    "you": "personal pronoun",
+    "your": "possessive pronoun",
+    "yours": "possessive pronoun",
+    "yourself": "reflexive pronoun",
+    "he": "personal pronoun (subject)",
+    "him": "personal pronoun (object)",
+    "his": "possessive pronoun",
+    "himself": "reflexive pronoun",
+    "she": "personal pronoun (subject)",
+    "her": "personal pronoun (object)",
+    "hers": "possessive pronoun",
+    "herself": "reflexive pronoun",
+    "it": "neutral personal pronoun",
+    "its": "possessive pronoun",
+    "itself": "reflexive pronoun",
+    "we": "personal pronoun (subject, plural)",
+    "us": "personal pronoun (object, plural)",
+    "our": "possessive pronoun (plural)",
+    "ours": "possessive pronoun (plural)",
+    "ourselves": "reflexive pronoun (plural)",
+    "they": "personal pronoun (subject, plural)",
+    "them": "personal pronoun (object, plural)",
+    "their": "possessive pronoun (plural)",
+    "theirs": "possessive pronoun (plural)",
+    "themselves": "reflexive pronoun (plural)",
+    "this": "demonstrative pronoun",
+    "that": "demonstrative pronoun",
+    "these": "demonstrative pronoun (plural)",
+    "those": "demonstrative pronoun (plural)",
+    "who": "relative/interrogative pronoun",
+    "whom": "relative/interrogative pronoun (object)",
+    "which": "relative/interrogative pronoun",
+    "what": "interrogative pronoun",
+    "whoever": "indefinite relative pronoun",
+    "everyone": "indefinite pronoun",
+    "someone": "indefinite pronoun",
+    "anyone": "indefinite pronoun",
+    "nobody": "indefinite pronoun",
+    "nothing": "indefinite pronoun",
+    "everything": "indefinite pronoun",
+    "something": "indefinite pronoun",
+    "anything": "indefinite pronoun",
+}
+
+if word in pronouns:
+    print(f"This word is a {pronouns[word]}!")
+
+common_nouns = [
+    "time", "year", "people", "way", "day", "man", "woman", "child",
+    "world", "life", "hand", "part", "place", "case", "week", "company",
+    "system", "program", "question", "work", "government", "number",
+    "night", "point", "home", "water", "room", "mother", "area", "money",
+    "story", "fact", "month", "lot", "right", "study", "book", "eye",
+    "job", "word", "business", "issue", "side", "kind", "head", "house",
+    "service", "friend", "father", "power", "hour", "game", "line",
+    "city", "community", "name", "president", "team", "minute", "idea",
+    "body", "information", "back", "parent", "face", "others", "level",
+    "office", "door", "health", "person", "art", "war", "history",
+    "party", "result", "change", "morning", "reason", "research",
+    "girl", "boy", "age", "food", "table", "chair", "dog", "cat",
+    "car", "road", "school", "teacher", "student", "family", "brother",
+    "sister", "phone", "music", "movie", "letter", "color", "animal",
+]
+
+if word in common_nouns:
+    print(f"'{word}' is a common noun — it refers to a person, place, thing, or idea.")
+
+common_verbs = [
+    "be", "is", "are", "was", "were", "am", "been", "being",
+    "have", "has", "had", "do", "does", "did", "will", "would",
+    "shall", "should", "may", "might", "must", "can", "could",
+    "go", "get", "make", "know", "think", "take", "see", "come",
+    "want", "look", "use", "find", "give", "tell", "work", "call",
+    "try", "ask", "need", "feel", "become", "leave", "put", "mean",
+    "keep", "let", "begin", "show", "hear", "play", "run", "move",
+    "live", "believe", "hold", "bring", "happen", "write", "provide",
+    "sit", "stand", "lose", "pay", "meet", "include", "continue",
+    "set", "learn", "change", "lead", "understand", "watch", "follow",
+    "stop", "create", "speak", "read", "spend", "grow", "open", "walk",
+    "win", "offer", "remember", "love", "consider", "appear", "buy",
+    "wait", "serve", "die", "send", "expect", "build", "stay", "fall",
+    "cut", "reach", "kill", "remain", "suggest", "raise", "pass",
+    "sell", "decide", "return", "explain", "hope", "develop", "carry",
+]
+
+if word in common_verbs:
+    print(f"'{word}' is a verb — it describes an action, occurrence, or state of being.")
+
+common_adjectives = [
+    "good", "new", "first", "last", "long", "great", "little", "own",
+    "other", "old", "right", "big", "high", "different", "small",
+    "large", "next", "early", "young", "important", "few", "public",
+    "bad", "same", "able", "free", "real", "best", "sure", "far",
+    "hard", "low", "true", "full", "open", "special", "easy", "clear",
+    "recent", "main", "short", "white", "black", "red", "blue", "green",
+    "strong", "whole", "happy", "dark", "nice", "simple", "hot", "cold",
+    "better", "wide", "beautiful", "fast", "dead", "ready", "close",
+    "heavy", "fine", "local", "late", "deep", "bright", "rich", "poor",
+    "smart", "tall", "quiet", "busy", "funny", "kind", "soft", "loud",
+    "calm", "brave", "wild", "sweet", "fresh", "clean", "dirty", "wet",
+    "dry", "sharp", "flat", "round", "square", "tiny", "huge", "normal",
+]
+
+if word in common_adjectives:
+    print(f"'{word}' is an adjective — it describes or modifies a noun.")
+
+common_adverbs = [
+    "up", "so", "out", "just", "now", "how", "then", "more", "also",
+    "here", "well", "only", "very", "even", "back", "there", "down",
+    "still", "in", "as", "too", "never", "most", "over", "again",
+    "after", "before", "around", "once", "always", "often", "away",
+    "perhaps", "already", "almost", "together", "far", "quite", "yet",
+    "soon", "however", "enough", "today", "tomorrow", "yesterday",
+    "inside", "outside", "nearly", "slowly", "quickly", "finally",
+    "suddenly", "usually", "really", "probably", "maybe", "actually",
+    "clearly", "exactly", "directly", "mostly", "hardly", "nearly",
+    "simply", "largely", "recently", "certainly", "especially",
+]
+
+if word in common_adverbs:
+    print(f"'{word}' is an adverb — it modifies a verb, adjective, or other adverb.")
+
+prefixes = {
+    "un": "not / opposite of (unhappy, unclear)",
+    "re": "again (rebuild, rewrite, return)",
+    "pre": "before (preview, prepare, prevent)",
+    "mis": "wrongly (misuse, mislead, mistake)",
+    "dis": "not / opposite (disagree, disappear)",
+    "over": "too much (overdo, overload, overlap)",
+    "under": "too little / below (underline, underdog)",
+    "out": "beyond / surpassing (outrun, outcome)",
+    "sub": "under / below (subway, submarine, subject)",
+    "super": "above / beyond (superhero, supermarket)",
+    "inter": "between (international, interact)",
+    "trans": "across (transport, transform, translate)",
+    "anti": "against (antibiotic, antivirus)",
+    "auto": "self (autobiography, automatic)",
+    "bi": "two (bicycle, bilingual, biweekly)",
+    "co": "together / with (cooperate, coexist)",
+    "de": "reverse / remove (decode, defrost, derail)",
+    "en": "cause to be (enable, encourage, enforce)",
+    "ex": "out of / former (export, exclude, ex-president)",
+    "fore": "before / in front (forecast, foreground)",
+    "hyper": "excessive (hyperactive, hyperbole)",
+    "il": "not (illegal, illogical, illiterate)",
+    "im": "not (impossible, impolite, impatient)",
+    "in": "not / into (incorrect, inside, input)",
+    "ir": "not (irregular, irresponsible, irrational)",
+    "macro": "large (macroeconomics, macroscale)",
+    "micro": "small (microscope, microphone)",
+    "mid": "middle (midnight, midway, midterm)",
+    "mono": "one (monologue, monarchy, monorail)",
+    "multi": "many (multiply, multicultural)",
+    "non": "not (nonfiction, nonprofit, nonsense)",
+    "post": "after (postwar, postpone, postgraduate)",
+    "pro": "in favour of (pro-democracy, promote)",
+    "semi": "half (semicircle, semifinal)",
+    "tele": "far / distant (telephone, television)",
+    "tri": "three (triangle, tricycle, trilogy)",
+    "ultra": "beyond / extreme (ultraviolet, ultrasound)",
+    "uni": "one (uniform, universe, unicycle)",
+}
+
+found_prefixes = []
+for prefix, meaning in prefixes.items():
+    if word.startswith(prefix):
+        found_prefixes.append((prefix, meaning))
+
+if found_prefixes:
+    for prefix, meaning in found_prefixes:
+        print(f"This word has the prefix '{prefix}-', meaning: {meaning}")
+
+suffixes = {
+   
+    "ologist": "a subject of study; a branch of knowledge",
+    "ance": "action, state, or quality",
+    "ence": "action, state, or quality",
+    "ation": "action or resulting state",
+    "sion": "state or condition",
+    "ure": "action or result",
+    "age": "action, state, or process",
+    "ery": "place, activity, or condition",
+    "eer": "person engaged in an activity",
+    "ist": "person who practices or believes in something",
+    "ity": "state or condition",
+    "ment": "result or process",
+    "ness": "state or quality",
+    "ship": "position, status, or relationship",
+    "hood": "state, condition, or quality",
+    "able": "capable of being",
+    "ible": "capable of being",
+    "ary": "relating to",
+    "al": "condition, quality, or relating to",
+    "ful": "full of",
+    "less": "without",
+    "ous": "full of or having qualities of",
+    "ive": "quality or nature of",
+    "ic": "relating to",
+    "ise": "to make or become",
+    "ize": "to make or become",
+    "ify": "to make",
+    "ate": "to make or cause",
+    "ward": "direction",
+    "wise": "in relation to",
+}
+
+endswith_suffixes = {
+    "ed": "past tense",
+    "ing": "present participle",
+    "ly": "manner",
+    "er": "person who performs an action",
+    "or": "person who performs an action",
+    "th": "state or quality",
+    "en": "to become or make",
+    "fy": "to make",
+}
+
+found_suffixes = []
+for suffix, meaning in suffixes.items():
+    if word.endswith(suffix):
+        found_suffixes.append((suffix, meaning))
+for suffix, meaning in endswith_suffixes.items():
+    if word.endswith(suffix):
+        found_suffixes.append((suffix, meaning))
+
+if found_suffixes:
+    for suffix, meaning in found_suffixes:
+        print(f"This word has the suffix '-{suffix}', meaning: {meaning}")
+
+length = len(word)
+print(f"This word is {length} letters long.", end=" ")
+if length <= 3:
+    print("It is a very short word.")
+elif length <= 6:
+    print("It is a short word.")
+elif length <= 10:
+    print("It is a medium length word.")
+else:
+    print("It is a long word.")
